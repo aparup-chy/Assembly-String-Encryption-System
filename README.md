@@ -221,7 +221,7 @@ This is an academic project. Feel free to fork and modify for learning purposes.
 
 ## 📧 Contact
 
-For questions or suggestions, please contact the team members through the course portal.
+For questions or suggestions, please contact me.
 
 ---
 
